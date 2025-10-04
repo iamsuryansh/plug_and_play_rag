@@ -1,0 +1,25 @@
+# Docker ignore file for RAG system
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.log
+logs/
+.pytest_cache/
+.coverage
+.git/
+.gitignore
+.DS_Store
+.env.local
+.env.*.local
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+README.md
+*.md
+!requirements.txt
+.vscode/
+.idea/

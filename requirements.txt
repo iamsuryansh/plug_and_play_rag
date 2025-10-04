@@ -1,0 +1,19 @@
+# Core FastAPI dependencies
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# RAG and Vector Database
+chromadb==0.4.18
+PyPDF2==3.0.1
+requests==2.31.0
+numpy==1.26.4
+
+# AI/LLM Integration
+google-generativeai==0.3.2
+
+# File handling
+aiofiles==23.2.1
