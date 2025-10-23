@@ -1,4 +1,4 @@
-# Plug-and-Play RAG System
+# Congilink - Plug-and-Play RAG System
 
 A simple, production-ready RAG (Retrieval-Augmented Generation) platform that allows developers to rapidly build and deploy custom Q&A systems using their own data sources.
 
